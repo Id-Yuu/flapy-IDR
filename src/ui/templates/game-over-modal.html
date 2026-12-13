@@ -1,0 +1,28 @@
+<div id="overlay-gameover" class="hidden absolute inset-0 bg-white/90 dark:bg-[#0f0a0a]/90 backdrop-blur-sm flex items-center justify-center p-4 z-30">
+  <div class="theme-modal max-w-sm w-full bg-white dark:bg-[#1a1111] border-2 border-red-600 dark:border-red-500 rounded-2xl p-6 shadow-2xl text-center">
+    <span class="inline-block bg-red-600 dark:bg-red-500 text-white text-[10px] font-extrabold px-2.5 py-0.5 rounded-full uppercase tracking-widest mb-2">HALTED</span>
+    <h2 id="go-title" class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-slate-100 mb-1 uppercase">INTERVENSI GAGAL</h2>
+    <p id="go-reason" class="text-xs text-slate-500 dark:text-slate-400 mb-5">Grafik menyentuh batas pasar.</p>
+    <div class="grid grid-cols-2 gap-2.5 mb-5 text-left">
+      <div class="bg-red-50 dark:bg-red-950/40 border border-red-200 dark:border-red-800 rounded-xl p-2.5">
+        <div data-i18n="goFinal" class="text-[10px] font-bold text-red-600 dark:text-red-300 uppercase">AKHIR</div>
+        <div id="go-final-val" class="font-mono-num text-sm sm:text-base font-extrabold text-red-700 dark:text-red-200 mt-0.5">Rp 20.000</div>
+      </div>
+      <div class="bg-slate-50 dark:bg-[#120b0b] border border-slate-200 dark:border-[#3a1f1f] rounded-xl p-2.5">
+        <div data-i18n="goSessionBest" class="text-[10px] font-bold text-slate-500 dark:text-slate-400 uppercase">TERKUAT</div>
+        <div id="go-session-val" class="font-mono-num text-sm sm:text-base font-extrabold text-slate-900 dark:text-slate-100 mt-0.5">Rp 11.200</div>
+      </div>
+      <div class="bg-slate-50 dark:bg-[#120b0b] border border-slate-200 dark:border-[#3a1f1f] rounded-xl p-2.5">
+        <div data-i18n="goAllTime" class="text-[10px] font-bold text-slate-500 dark:text-slate-400 uppercase">REKOR</div>
+        <div id="go-best-val" class="font-mono-num text-sm sm:text-base font-extrabold text-slate-900 dark:text-slate-100 mt-0.5">Rp 10.500</div>
+      </div>
+      <div class="bg-slate-50 dark:bg-[#120b0b] border border-slate-200 dark:border-[#3a1f1f] rounded-xl p-2.5">
+        <div data-i18n="goScore" class="text-[10px] font-bold text-slate-500 dark:text-slate-400 uppercase">CANDLE</div>
+        <div id="go-score-val" class="font-mono-num text-sm sm:text-base font-extrabold text-red-600 dark:text-red-400 mt-0.5">0</div>
+      </div>
+    </div>
+    <button id="btn-restart" data-i18n="btnRestart" type="button" class="w-full py-3 px-5 bg-red-600 hover:bg-red-700 dark:bg-red-500 dark:hover:bg-red-600 active:scale-98 text-white font-extrabold text-sm sm:text-base rounded-xl shadow-md transition cursor-pointer uppercase tracking-wider">
+      ULANGI
+    </button>
+  </div>
+</div>

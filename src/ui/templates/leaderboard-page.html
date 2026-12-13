@@ -1,0 +1,61 @@
+<section id="leaderboard-page" class="hidden absolute inset-0 z-40 bg-white dark:bg-[#0f0a0a] overflow-y-auto theme-surface">
+  <div class="max-w-2xl mx-auto px-4 py-6 sm:py-10">
+    <!-- Header -->
+    <div class="flex items-start justify-between mb-5">
+      <div>
+        <div class="inline-flex items-center space-x-1.5 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 text-amber-700 dark:text-amber-300 text-[11px] font-extrabold px-2.5 py-0.5 rounded-full mb-2 uppercase tracking-wider">
+          <span>🏆</span>
+          <span>USD / IDR</span>
+        </div>
+        <h1 data-i18n="leaderboardTitle" class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-slate-100 uppercase tracking-tight">
+          PAPAN PERINGKAT
+        </h1>
+        <p data-i18n="leaderboardSubtitle" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
+          Pencapaian terbaikmu tersimpan lokal di perangkat ini.
+        </p>
+      </div>
+      <button
+        id="btn-back-to-game"
+        data-i18n="btnBackToGame"
+        type="button"
+        class="shrink-0 ml-3 px-3 py-2 text-[11px] font-extrabold uppercase tracking-wider rounded-lg bg-red-600 hover:bg-red-700 text-white shadow-sm transition active:scale-95 cursor-pointer"
+      >
+        KEMBALI BERMAIN
+      </button>
+    </div>
+
+    <!-- Empty state -->
+    <div id="lb-empty" class="hidden text-center py-16 border-2 border-dashed border-slate-200 dark:border-[#3a1f1f] rounded-2xl">
+      <div class="text-4xl mb-3">🏅</div>
+      <p data-i18n="leaderboardEmpty" class="text-sm text-slate-500 dark:text-slate-400 max-w-sm mx-auto">
+        Belum ada rekor. Mulai bermain untuk mengisi papan peringkat!
+      </p>
+    </div>
+
+    <!-- Table -->
+    <div id="lb-table-wrap" class="border border-slate-200 dark:border-[#3a1f1f] rounded-2xl overflow-hidden">
+      <div class="grid grid-cols-[40px_1fr_70px_120px] sm:grid-cols-[56px_1fr_90px_140px] bg-slate-50 dark:bg-[#120b0b] border-b border-slate-200 dark:border-[#3a1f1f] px-3 sm:px-4 py-2.5 text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+        <div data-i18n="leaderboardColRank">#</div>
+        <div data-i18n="leaderboardColRate">RATE TERKUAT</div>
+        <div data-i18n="leaderboardColCandle" class="text-center">CANDLE</div>
+        <div data-i18n="leaderboardColDate" class="text-right">TANGGAL</div>
+      </div>
+      <div id="lb-rows" class="divide-y divide-slate-100 dark:divide-[#3a1f1f]"></div>
+    </div>
+
+    <!-- Footer actions -->
+    <div class="mt-5 flex items-center justify-between">
+      <span id="lb-count" class="text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider">
+        0 / 50
+      </span>
+      <button
+        id="btn-clear-board"
+        data-i18n="btnClearBoard"
+        type="button"
+        class="px-3 py-1.5 text-[11px] font-extrabold uppercase tracking-wider rounded-md border border-red-200 dark:border-red-800 bg-red-50 dark:bg-red-950/40 hover:bg-red-100 dark:hover:bg-red-950/60 text-red-600 dark:text-red-300 transition active:scale-95 cursor-pointer"
+      >
+        HAPUS SEMUA
+      </button>
+    </div>
+  </div>
+</section>
